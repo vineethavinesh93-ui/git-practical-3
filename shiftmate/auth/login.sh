@@ -1,6 +1,5 @@
 #!/bin/bash
-# SHIFT-5: Login, "Remember me" and password reset (ShiftMate)
-# Stub of the auth API calls used in smoke tests.
+# SHIFT-5 login + password reset
 
 MAX_ATTEMPTS=5
 LOCK_MINUTES=15
